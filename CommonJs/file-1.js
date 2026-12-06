@@ -1,4 +1,4 @@
 const a = 10;
-const b = 200;
+const b = "tisha";
 
-console.log(a + b);
+module.exports = {a, b};
